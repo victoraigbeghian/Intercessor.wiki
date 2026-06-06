@@ -26,7 +26,8 @@ Visitors submit prayer requests through a front-end form. Site administrators mo
 - [WordPress.org Plugin Page](https://wordpress.org/plugins/intercessor)
 - [GitHub Repository](https://github.com/victoraigbeghian/intercessor)
 - [Submit a Bug Report](https://github.com/victoraigbeghian/intercessor/issues)
-- [Live Demo — Waymaker Ministry](https://www.waymakerministry.org/prayer-request/)
+- [Prayer Form Live Demo — Way Maker Ministry](https://www.waymakerministry.org/prayer-request/)
+- [Prayer Wall Live Demo — Way Maker Ministry](https://www.waymakerministry.org/prayer-request/prayer-wall/)
 
 ## Requirements
 
