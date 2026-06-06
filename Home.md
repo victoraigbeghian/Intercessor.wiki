@@ -1,9 +1,8 @@
-# Welcome to the intercessor wiki!
-# Intercessor — WordPress Prayer Request Plugin
+# Welcome to Intercessor — WordPress Prayer Request Plugin
 
 Intercessor gives churches, ministries, and faith-based communities a complete prayer request management system built on WordPress.
 
-Visitors submit prayer requests through a front-end form. Site administrators moderate, track, and manage those requests from the WordPress dashboard. Logged-in members can browse approved requests on a Prayer Wall and record that they've prayed, with live counters and optional email notifications to requesters.
+Visitors submit prayer requests through a front-end form. Site administrators moderate, track, and manage those requests from the WordPress dashboard. Approved public prayer requests are displayed on a Prayer Wall. When these requests are prayed for, live counters record the prayed counts. Requesters receive optional email notifications showing the prayed counts. Private prayer requests are only visible to site administrators or prayer managers.
 
 ## Wiki Contents
 
