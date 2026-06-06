@@ -1,4 +1,4 @@
-Welcome to the intercessor wiki!
+# Welcome to the intercessor wiki!
 # Intercessor — WordPress Prayer Request Plugin
 
 Intercessor gives churches, ministries, and faith-based communities a complete prayer request management system built on WordPress.
